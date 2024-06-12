@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="read">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script type="module" src="./js/main.js" defer></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+
+    <title>Timer Clima</title>
+</head>
+
+<body>
+    <section class="all-content">
+        <main>
+            <section id="tasks-section" class="">
+                <span class="quest-of-task">
+                    QUAL SUA </span>
+                <span class="quest-of-task">
+                    TAREFA?
+                </span>
+
+                <section id="select-task">
+
+                    <button data-task="read" class="task">
+                        <i class="ph ph-books"></i>
+                        <div class="bg-button"></div>
+                    </button>
+
+                    <button data-task="job" class="task">
+                        <i class="ph ph-briefcase"></i>
+                        <div class="bg-button"></div>
+                    </button>
+
+                    <button data-task="clear" class="task">
+                        <i class="ph ph-broom"></i>
+                        <div class="bg-button"></div>
+                    </button>
+
+                </section>
+            </section>
+
+            <section id="select-timer" class="timerm hide">
+                <header id="mute" class="playing">
+                    <button id="mute-button">
+                        <i class="ph ph-speaker-slash"></i>
+                    </button>
+                    <button id="play-button">
+                        <i class="ph ph-speaker-high"></i>
+                    </button>
+                </header>
+                <section id="timer">
+                    <span id="minutes">00</span>
+                    <span>:</span>
+                    <span id="seconds">00</span>
+                </section>
+
+                <section id="controls">
+                    <button>
+                        <i class="ph ph-play-circle"></i>
+                    </button>
+                    <button>
+                        <i class="ph ph-stop-circle"></i>
+                    </button>
+                    <button>
+                        <i class="ph ph-plus-circle"></i>
+                    </button>
+                    <button>
+                        <i class="ph ph-minus-circle"></i>
+                    </button>
+                </section>
+
+                <section id="select-action">
+
+                    <button class="action">
+                        <i class="ph ph-barbell"></i>
+                        <div class="bg-button"></div>
+                    </button>
+                    <button class="action">
+                        <i class="ph ph-coffee"></i>
+                        <div class="bg-button"></div>
+                    </button>
+
+                </section>
+                <footer>
+                    <button id="home-back">
+                        <i class="ph ph-caret-circle-left"></i>
+                    </button>
+                </footer>
+            </section>
+        </main>
+    </section>
+</body>
+
+</html>
