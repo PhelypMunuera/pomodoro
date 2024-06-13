@@ -91,16 +91,18 @@ button {
     cursor: pointer;
 }
 
-header button {
+div button {
     position: absolute;
     top: 1.6rem;
     right: 1.6rem;
+    
+}
+div button .ph {
     color: var(--bg-stations);
 }
 
-
-header.playing #mute-button,
-header:not(.playing) #play-button {
+div.is-playing #mute-button,
+div:not(.is-playing) #play-button {
     display: none;
 }
 
