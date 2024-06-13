@@ -22,22 +22,22 @@ body {
     height: 100vh;
 }
 
-html.clear body {
-    background-image: url('./assets/img/clean.png');
+html.organization body {
+    background-image: url('../assets/img/clean.png');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
 }
 
 html.read body {
-    background-image: url('./assets/img/read.png');
+    background-image: url('../assets/img/read.png');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
 }
 
 html.job body {
-    background-image: url('./assets/img/job.png');
+    background-image: url('../assets/img/job.png');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -127,9 +127,10 @@ header:not(.playing) #play-button {
     justify-content: center;
     gap: 2rem;
 }
-#select-task {
+#buttons-for-selected-a-tesk {
     display: flex;
     flex-direction: row;
+    gap: 2rem;
 }
 #select-action button,
 #tasks-section button
