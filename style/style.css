@@ -177,7 +177,7 @@ div:not(.is-playing) #play-button {
 
 
 
-.action {
+.action, .task {
     background-color: var(--bg-stations);
 }
 
