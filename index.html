@@ -52,7 +52,7 @@
 
             <section id="timer-display-sreen" class="timer hide">
                 
-                <div id="mute" class="is-playing">
+                <div id="satate-of-music" class="is-playing">
                     <button id="mute-button">
                         <i class="ph ph-speaker-slash"></i>
                     </button>
@@ -68,22 +68,29 @@
                 </section>
 
                 <section id="controls">
-                    <button>
+                    <button
+                        data-action="play">
                         <i class="ph ph-play-circle"></i>
                     </button>
-                    <button>
+                    <button
+                        data-action="pause">
+                        <i class="ph ph-pause-circle"></i>
+                    </button>
+                    <button
+                        data-action="stop">
                         <i class="ph ph-stop-circle"></i>
                     </button>
-                    <button>
+                    <button
+                    data-action="more">
                         <i class="ph ph-plus-circle"></i>
                     </button>
-                    <button>
+                    <button
+                    data-action="minus">
                         <i class="ph ph-minus-circle"></i>
                     </button>
                 </section>
 
                 <section id="select-action">
-
                     <button class="action">
                         <i class="ph ph-barbell"></i>
                         <div class="bg-button"></div>
@@ -92,8 +99,8 @@
                         <i class="ph ph-coffee"></i>
                         <div class="bg-button"></div>
                     </button>
-
                 </section>
+
                 <footer>
                     <button id="home-back">
                         <i class="ph ph-caret-circle-left"></i>
