@@ -1,18 +1,16 @@
 import * as el from "./elements.js"
-import * as state from "./state.js"
-let minutes = 0
+import state from "./state.js"
+el.executeButton.addEventListener('click', () => { updateDisplay(25,0) })
+el.timeToRelaxButton.addEventListener('click', () => { updateDisplay(5,0) })
 
-el.executeButton.addEventListener('click', () => {
-    minutes = 25
-
-    el.minutes.innerText = String(minutes)
-})
-el.timeToRelaxButton.addEventListener('click', () => {
-    minutes = 5
+export function updateDisplay(minutes, seconds) {
+    state.minutes = minutes
+    state.seconds = seconds
 
     el.minutes.innerText = String(minutes)
     el.minutes.innerText = String(minutes).padStart(2, "0")
-    
-})
 
-el.minutes.innerText = String(minutes).padStart(2, "0")
+    el.seconds.innerText = String(seconds)
+    el.seconds.innerText = String(seconds).padStart(2, "0")
+
+}
