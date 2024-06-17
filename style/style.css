@@ -100,8 +100,8 @@ div button {
 div button .ph {
     color: var(--bg-stations);
 }
-section.is-running  #play-button,
-section:not(.is-running)  #pause-button,
+#controls.is-running  #play-button,
+#controls:not(.is-running) #pause-button,
 
 div.is-playing #mute-button,
 div:not(.is-playing) #play-button {

@@ -11,16 +11,15 @@ controls.addEventListener('click', (event) => {
     
     switch (actions) {
         case 'play': 
-        action.play()
-
+        action.start()
         break;
         
         case'stop':
-        console.log('stop 2')
+        action.stop()
         break;
 
         case'pause': 
-        console.log('pause 5')
+        action.pause()
         break;
 
         case'more': 
