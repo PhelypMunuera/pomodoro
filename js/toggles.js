@@ -1,5 +1,5 @@
 const bgSelectTask = document.querySelector('#tasks-section')
-const bgSelectTimer = document.querySelector('#timer-display-sreen')
+const bgSelectTimer = document.querySelector('#timer-display-screen')
 const taskButtons = document.querySelectorAll('.task')
 
 
